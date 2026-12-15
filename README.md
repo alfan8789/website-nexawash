@@ -1,10 +1,10 @@
-# NexaWash — Official Website
+# SakaCarWash — Official Website
 
-Multi-page static website for NexaWash, built for deployment to Cloudflare Workers Static Assets.
+Multi-page static website for SakaCarWash, built for deployment to Cloudflare Workers Static Assets.
 
 ## Pages
 - `/` Home
-- `/tentang.html` About NexaWash
+- `/tentang.html` About SakaCarWash
 - `/produk.html` Car wash equipment and technology
 - `/layanan.html` Installation, maintenance and support
 - `/artikel/` Educational articles
