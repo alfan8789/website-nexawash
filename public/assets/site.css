@@ -25,3 +25,14 @@
 .portfolio-empty-icon{font-size:54px}.portfolio-empty h2{font:800 28px Manrope;color:var(--navy);margin:12px 0}.portfolio-empty p{color:var(--muted);max-width:580px;margin:0 auto 22px}
 .product-grid{align-items:stretch}.product-grid .product-card{height:100%}
 @media(max-width:700px){.product-visual{height:180px}}
+
+
+/* Tombol kontak mengambang SakaCarWash */
+.floating-contact{position:fixed;right:20px;bottom:22px;z-index:50;display:flex;flex-direction:column;gap:11px}
+.floating-contact__button{display:flex;align-items:center;justify-content:center;gap:9px;min-width:54px;height:54px;padding:0 17px;border-radius:999px;color:#fff;font-size:14px;font-weight:800;box-shadow:0 8px 24px rgba(16,43,73,.22);transition:transform .2s,box-shadow .2s}
+.floating-contact__button:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(16,43,73,.28)}
+.floating-contact__button>span:first-child{font-size:23px;line-height:1}
+.floating-contact__whatsapp{background:#16a34a}
+.floating-contact__phone{background:#0879dc}
+.floating-contact__label{display:inline}
+@media(max-width:700px){.floating-contact{right:13px;bottom:14px;gap:9px}.floating-contact__button{height:50px;padding:0 15px;font-size:13px}}
