@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Tambahkan baris Sitemap setelah domain produksi NexaWash ditetapkan.
+# Contoh: Sitemap: https://domain-resmi-anda/sitemap.xml
