@@ -69,3 +69,24 @@
 .nav a[aria-current=page]:not(.navcta):after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--cyan));animation:sakaActiveGlow 2.8s ease-in-out infinite}
 @keyframes sakaActiveGlow{0%,100%{opacity:.55;transform:scaleX(.82)}50%{opacity:1;transform:scaleX(1)}}
 @media(prefers-reduced-motion:reduce){.nav .navcta,.nav a[aria-current=page]:not(.navcta):after{animation:none}}
+
+
+/* Navigasi katalog SakaCarWash — terinspirasi pola header toko Raja Carwash */
+.header{box-shadow:0 5px 22px rgba(16,43,73,.055)}
+.navwrap{gap:18px;min-height:82px}
+.nav{gap:clamp(12px,1.65vw,23px);flex:1;justify-content:center}
+.nav a,.navdrop-toggle{font-size:13px;font-weight:800;white-space:nowrap}
+.nav-dropdown{position:relative;display:flex;align-items:center;height:82px}
+.navdrop-toggle{border:0;background:transparent;color:#425a70;padding:12px 0;cursor:pointer;font-family:inherit}
+.navdrop-toggle span{color:var(--orange);font-size:17px;margin-left:3px}
+.navdrop-toggle:hover,.nav-dropdown.is-open .navdrop-toggle{color:var(--blue)}
+.nav-menu{position:absolute;top:calc(100% - 5px);left:-18px;display:none;min-width:245px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 45px rgba(16,43,73,.16);z-index:40}
+.nav-dropdown:hover .nav-menu,.nav-dropdown:focus-within .nav-menu,.nav-dropdown.is-open .nav-menu{display:grid}
+.nav-menu a{padding:10px 12px;border-radius:9px;font-size:13px;color:#425a70;white-space:normal}
+.nav-menu a:hover{background:#eff8ff;color:var(--blue)}
+.nav-search{display:flex;align-items:center;flex:0 1 220px;min-width:150px;border:1px solid #dce7ef;border-radius:999px;background:#f8fbfd;overflow:hidden;height:42px}
+.nav-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;padding:0 13px;font:500 12px 'DM Sans',sans-serif;color:var(--ink)}
+.nav-search button{height:34px;width:38px;flex:0 0 38px;margin-right:4px;border:0;border-radius:50%;background:var(--orange);color:#fff;font-size:23px;line-height:1;cursor:pointer}
+.nav-search:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px rgba(8,121,220,.09)}
+@media(max-width:1050px){.navwrap{gap:12px}.nav{gap:12px}.nav-search{flex-basis:175px}.brand{font-size:22px}.brandmark{width:38px;height:38px}}
+@media(max-width:700px){.navwrap{min-height:68px;flex-wrap:wrap;justify-content:space-between}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:14px 20px 20px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:3px}.nav.open{display:flex}.nav a{padding:10px 9px}.nav .navcta{text-align:center;margin-top:5px}.nav-dropdown{height:auto;display:block}.navdrop-toggle{width:100%;text-align:left;padding:10px 9px}.nav-menu{position:static;min-width:0;margin:0 0 8px 10px;padding:5px 8px;border:0;border-left:2px solid #d9efff;border-radius:0;box-shadow:none}.nav-dropdown:hover .nav-menu{display:none}.nav-dropdown.is-open .nav-menu,.nav-dropdown:focus-within .nav-menu{display:grid}.nav-search{order:3;flex:1 1 100%;height:40px;margin:0 0 10px}.header .navwrap{padding-top:9px;padding-bottom:9px}.header .nav{top:68px}}
