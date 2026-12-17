@@ -152,3 +152,5 @@ html,body,button,input,textarea,select{font-family:Helvetica,Arial,sans-serif}
 /* Ikon produk robotik di beranda: thumbnail kecil dengan gambar utuh */
 .card-icon-image{width:82px;height:64px;padding:5px;overflow:hidden;background:#fff1f2;border:1px solid #f7d6da;border-radius:14px;}
 .card-icon-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;}
+
+.shipping-promo{background:#fff1f2;border-bottom:1px solid #ffd3d9;color:#c51630}.shipping-promo .container{min-height:54px;display:flex;align-items:center;justify-content:center;gap:12px;text-align:center;padding-top:7px;padding-bottom:7px}.shipping-promo img{width:34px;height:34px;object-fit:contain}.shipping-promo strong{font-size:15px;font-weight:800;letter-spacing:.1px}@media(max-width:600px){.shipping-promo .container{min-height:48px;gap:9px}.shipping-promo img{width:28px;height:28px}.shipping-promo strong{font-size:13px;line-height:1.35}}
