@@ -147,3 +147,8 @@ html,body,button,input,textarea,select{font-family:Helvetica,Arial,sans-serif}
 .hero-showcase__image{background:#f3f5f7;}
 .hero-showcase__image img{object-fit:contain;object-position:center;width:100%;height:100%;}
 @media(max-width:700px){.hero-showcase__image{height:clamp(190px,58vw,300px);}}
+
+
+/* Ikon produk robotik di beranda: thumbnail kecil dengan gambar utuh */
+.card-icon-image{width:82px;height:64px;padding:5px;overflow:hidden;background:#fff1f2;border:1px solid #f7d6da;border-radius:14px;}
+.card-icon-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;}
